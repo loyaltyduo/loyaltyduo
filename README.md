@@ -1,2 +1,2 @@
-<p align="center">‎‎<img src="https://biscuit.crd.co/assets/images/gallery02/8ad1768c.gif?v=cc1c6dfa" alt="^_^"/> ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ <a href="https://partyperson.atabook.org/" target="blank">atabook</a></p>
-<p align="center"><img src="https://64.media.tumblr.com/74d57457a009d635995fb8062ef6127e/09dc6259cc20347a-a3/s500x750/0591452525d1bc660bcf851ac255c2003aa7fdec.pnj" alt="kenadian"/></p>
+<p align="center">‎‎<img src="https://peristille.carrd.co/assets/images/gallery13/b60840ad.jpg?v=6b8cbed3" alt="^_^"/> ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ <a href="https://partyperson.atabook.org/" target="blank">atabook</a></p>
+<p align="center"><img src="https://pbs.twimg.com/media/HYW5reyWEAAlMLB?format=jpg&name=large" alt="loyalty"/></p>
